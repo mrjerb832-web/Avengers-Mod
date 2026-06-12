@@ -1,0 +1,19 @@
+{
+  "Name": "Nova's Avengers Mod",
+  "Author": "Nova Interactive",
+  "Description": "Adds The Avengers to PPG",
+  "ModVersion": "1.0",
+  "GameVersion": "Latest",
+  "ThumbnailPath": "thumb.png",
+  "EntryPoint": "Mod.Mod",
+  "Tags": [
+    "Fun"
+  ],
+  "Scripts": [
+    "mod.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": "3679497730",
+  "AssemblyName": null
+}
